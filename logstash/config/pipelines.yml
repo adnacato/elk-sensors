@@ -1,0 +1,5 @@
+- pipeline.id: sensors_batch
+  path.config: /usr/share/logstash/pipeline/pipeline_batch.conf
+
+- pipeline.id: sensors_rt_http
+  path.config: /usr/share/logstash/pipeline/pipeline_rt_http.conf
