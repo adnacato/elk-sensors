@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Logs / temporales
+*.log
+*.tmp
+
+# Datos locales (subimos solo samples pequeños)
+data/**
+!data/batch/*.csv
+
+# Entornos
+.env
+.venv/
